@@ -1,0 +1,676 @@
+/* ==============================
+   FIXED NAVBAR
+================================= */
+
+.emp-navbar {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    width: 100%;
+    height: var(--navbar-height);
+
+    background-color: var(--navbar-bg);
+
+    border-bottom: 1px solid var(--border-color);
+
+    box-shadow: var(--card-shadow);
+
+    z-index: 1030;
+
+}
+
+.navbar-container {
+
+    width: 100%;
+    max-width: 1600px;
+
+    height: 100%;
+
+    margin: 0 auto;
+    padding: 0 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+}
+
+
+/* ==============================
+   BRANDING
+================================= */
+
+.brand {
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    text-decoration: none;
+    flex-shrink: 0;
+
+}
+
+.brand-icon {
+
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #2563eb;
+    color: #ffffff;
+
+    border-radius: 10px;
+
+}
+
+.brand-name {
+
+    font-size: 22px;
+    font-weight: 700;
+
+    color: var(--text-primary);
+
+    letter-spacing: -0.7px;
+
+}
+
+.brand-name span {
+
+    color: var(--primary-color);
+
+}
+
+
+/* ==============================
+   NAVIGATION LINKS
+================================= */
+
+.nav-menu {
+
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+
+}
+
+.emp-nav-link {
+
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 10px 12px;
+
+    border-radius: 8px;
+
+    color: var(--text-secondary);
+
+    font-size: 14px;
+    font-weight: 500;
+
+    white-space: nowrap;
+
+    text-decoration: none;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+
+}
+
+.emp-nav-link:hover {
+
+    background-color: var(--hover-bg);
+    color: var(--primary-color);
+
+}
+
+.emp-nav-link.active {
+
+    background-color: #eff6ff;
+    color: #2563eb;
+
+    font-weight: 600;
+
+}
+
+[data-bs-theme="dark"] .emp-nav-link.active {
+
+    background-color: rgba(96, 165, 250, 0.15);
+    color: #60a5fa;
+
+}
+
+
+/* ==============================
+   NAVBAR ACTIONS
+================================= */
+
+.nav-actions {
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    flex-shrink: 0;
+
+}
+
+.nav-login,
+.nav-register {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 9px 14px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    text-decoration: none;
+
+}
+
+.nav-login {
+
+    background-color: transparent;
+
+    color: var(--text-primary);
+
+    border: 1px solid var(--border-color);
+
+}
+
+.nav-login:hover {
+
+    background-color: var(--hover-bg);
+    color: var(--primary-color);
+
+}
+
+.nav-register {
+
+    background-color: #2563eb;
+    color: #ffffff;
+
+    border: 1px solid #2563eb;
+
+}
+
+.nav-register:hover {
+
+    background-color: #1d4ed8;
+    color: #ffffff;
+
+}
+
+
+/* ==============================
+   MOBILE MENU BUTTON
+================================= */
+
+.mobile-menu-button {
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+}
+
+
+/* ==============================
+   TABLET AND MOBILE
+================================= */
+
+@media (max-width: 1200px) {
+
+    .mobile-menu-button {
+
+        display: flex;
+
+    }
+
+    .nav-menu {
+
+        display: none;
+
+        position: absolute;
+
+        top: var(--navbar-height);
+        left: 0;
+        right: 0;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 16px;
+
+        background-color: var(--navbar-bg);
+
+        border-bottom: 1px solid var(--border-color);
+
+        box-shadow: var(--card-shadow);
+
+        max-height: calc(100dvh - var(--navbar-height));
+
+        overflow-y: auto;
+
+    }
+
+    .nav-menu.open {
+
+        display: flex;
+
+    }
+
+    .emp-nav-link {
+
+        padding: 13px 16px;
+
+    }
+
+}
+
+
+/* ==============================
+   SMALL MOBILE SCREENS
+================================= */
+
+@media (max-width: 576px) {
+
+    .navbar-container {
+
+        padding: 0 12px;
+        gap: 8px;
+
+    }
+
+    .brand {
+
+        gap: 6px;
+
+    }
+
+    .brand-name {
+
+        font-size: 17px;
+
+    }
+
+    .brand-icon {
+
+        width: 32px;
+        height: 32px;
+
+    }
+
+    .brand-icon svg {
+
+        width: 19px;
+
+    }
+
+    .nav-actions {
+
+        gap: 5px;
+
+    }
+
+    .nav-login,
+    .nav-register {
+
+        width: 32px;
+        height: 34px;
+
+        padding: 0;
+
+    }
+
+    .nav-login span,
+    .nav-register span {
+
+        position: absolute;
+
+        width: 1px;
+        height: 1px;
+
+        overflow: hidden;
+
+        clip-path: inset(50%);
+
+        white-space: nowrap;
+
+    }
+
+    .nav-actions .theme-toggle,
+    .mobile-menu-button {
+
+        width: 32px;
+        height: 34px;
+
+    }
+
+}
+
+/* ==============================
+   USER PROFILE
+================================= */
+
+.profile-wrapper {
+
+    position: relative;
+
+}
+
+.profile-trigger {
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 5px 9px;
+
+    background-color: transparent;
+    color: var(--text-primary);
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+
+    cursor: pointer;
+
+}
+
+.profile-trigger:hover {
+
+    background-color: var(--hover-bg);
+
+}
+
+.profile-avatar {
+
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #2563eb;
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    border-radius: 50%;
+
+    flex-shrink: 0;
+
+}
+
+.profile-info {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    line-height: 1.4;
+
+}
+
+.profile-name {
+
+    max-width: 110px;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: var(--text-primary);
+
+}
+
+.profile-role {
+
+    font-size: 11px;
+
+    color: var(--text-secondary);
+
+}
+
+
+/* ==============================
+   PROFILE DROPDOWN
+================================= */
+
+.profile-dropdown {
+
+    position: absolute;
+
+    top: calc(100% + 12px);
+    right: 0;
+
+    width: 240px;
+
+    background-color: var(--card-bg);
+
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+
+    box-shadow: var(--card-shadow);
+
+    padding: 7px;
+
+    z-index: 1040;
+
+}
+
+.dropdown-user-info {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 4px;
+
+    padding: 12px;
+
+    overflow-wrap: anywhere;
+
+}
+
+.dropdown-user-info strong {
+
+    color: var(--text-primary);
+
+    font-size: 14px;
+
+}
+
+.dropdown-user-info > span {
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+}
+
+.profile-divider {
+
+    height: 1px;
+
+    background-color: var(--border-color);
+
+    margin: 5px 0;
+
+}
+
+.profile-menu-item {
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    padding: 10px 12px;
+
+    background-color: transparent;
+    color: var(--text-primary);
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    text-align: left;
+    text-decoration: none;
+
+    cursor: pointer;
+
+}
+
+.profile-menu-item:hover {
+
+    background-color: var(--hover-bg);
+    color: var(--primary-color);
+
+}
+
+.logout-button {
+
+    color: var(--danger-color);
+
+}
+
+.logout-button:hover {
+
+    background-color: rgba(220, 38, 38, 0.08);
+    color: var(--danger-color);
+
+}
+
+.logout-button:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+}
+
+
+/* ==============================
+   ROLE BADGES
+================================= */
+
+.dropdown-user-info .role-badge {
+
+    display: inline-flex;
+
+    padding: 3px 8px;
+
+    border-radius: 5px;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    margin-top: 4px;
+
+}
+
+.dropdown-user-info .admin-role {
+
+    background-color: rgba(37, 99, 235, 0.12);
+    color: var(--primary-color);
+
+}
+
+.dropdown-user-info .employee-role {
+
+    background-color: rgba(22, 163, 74, 0.12);
+    color: var(--success-color);
+
+}
+
+
+/* ==============================
+   MOBILE PROFILE
+================================= */
+
+@media (max-width: 576px) {
+
+    .profile-info,
+    .profile-chevron {
+
+        display: none;
+
+    }
+
+    .profile-trigger {
+
+        padding: 2px;
+
+        border: none;
+
+    }
+
+    .profile-avatar {
+
+        width: 32px;
+        height: 32px;
+
+    }
+
+    .profile-dropdown {
+
+        position: fixed;
+
+        top: calc(var(--navbar-height) + 8px);
+        right: 12px;
+
+        width: min(240px, calc(100vw - 24px));
+
+    }
+
+}

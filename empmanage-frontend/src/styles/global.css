@@ -1,0 +1,277 @@
+/* ==============================
+   LIGHT THEME
+================================= */
+
+:root,
+[data-bs-theme="light"] {
+
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+
+    --background-color: #f8fafc;
+    --card-bg: #ffffff;
+    --navbar-bg: #ffffff;
+    --footer-bg: #ffffff;
+
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+
+    --border-color: #e2e8f0;
+    --hover-bg: #f1f5f9;
+
+    --success-color: #15803d;
+    --danger-color: #dc2626;
+    --warning-color: #b45309;
+
+    --card-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+    --navbar-height: 70px;
+
+}
+
+
+/* ==============================
+   DARK THEME
+================================= */
+
+[data-bs-theme="dark"] {
+
+    --primary-color: #60a5fa;
+    --primary-hover: #93c5fd;
+
+    --background-color: #0f172a;
+    --card-bg: #1e293b;
+    --navbar-bg: #1e293b;
+    --footer-bg: #1e293b;
+
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+
+    --border-color: #334155;
+    --hover-bg: #334155;
+
+    --success-color: #4ade80;
+    --danger-color: #f87171;
+    --warning-color: #fbbf24;
+
+    --card-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+
+}
+
+
+/* ==============================
+   GLOBAL STYLING
+================================= */
+
+body {
+
+    background-color: var(--background-color);
+    color: var(--text-primary);
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+
+}
+
+h1, h2, h3, h4, h5, h6 {
+
+    color: var(--text-primary);
+    font-weight: 600;
+
+}
+
+a {
+
+    color: var(--primary-color);
+    text-decoration: none;
+
+}
+
+a:hover {
+
+    color: var(--primary-hover);
+
+}
+
+.text-muted,
+.text-secondary {
+
+    color: var(--text-secondary) !important;
+
+}
+
+
+/* ==============================
+   CARDS
+================================= */
+
+.card {
+
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+
+    box-shadow: var(--card-shadow);
+
+}
+
+
+/* ==============================
+   FORM CONTROLS
+================================= */
+
+.form-control,
+.form-select {
+
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+
+}
+
+.form-control:focus,
+.form-select:focus {
+
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+
+    border-color: var(--primary-color);
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+
+}
+
+.form-control::placeholder {
+
+    color: var(--text-secondary);
+
+}
+
+
+/* ==============================
+   BUTTONS
+================================= */
+
+.btn {
+
+    border-radius: 8px;
+    font-weight: 500;
+
+}
+
+.btn-primary {
+
+    --bs-btn-bg: #2563eb;
+    --bs-btn-border-color: #2563eb;
+    --bs-btn-hover-bg: #1d4ed8;
+    --bs-btn-hover-border-color: #1d4ed8;
+    --bs-btn-active-bg: #1e40af;
+    --bs-btn-active-border-color: #1e40af;
+    --bs-btn-color: #ffffff;
+
+}
+
+
+/* ==============================
+   TABLES
+================================= */
+
+.table {
+
+    --bs-table-bg: var(--card-bg);
+    --bs-table-color: var(--text-primary);
+    --bs-table-border-color: var(--border-color);
+    --bs-table-hover-bg: var(--hover-bg);
+    --bs-table-hover-color: var(--text-primary);
+
+}
+
+.table thead th {
+
+    background-color: var(--hover-bg);
+    color: var(--text-secondary);
+
+    font-size: 13px;
+    font-weight: 600;
+
+}
+
+
+/* ==============================
+   THEME TOGGLE
+================================= */
+
+.theme-toggle {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+
+}
+
+.theme-toggle:hover {
+
+    background-color: var(--hover-bg);
+
+}
+
+
+/* ==============================
+   TEMPORARY NAVIGATION
+================================= */
+
+.test-navbar {
+
+    background-color: var(--navbar-bg);
+    border-bottom: 1px solid var(--border-color);
+
+}
+
+.test-navbar a {
+
+    color: var(--text-secondary);
+    font-weight: 500;
+
+}
+
+.test-navbar a:hover,
+.test-navbar a.active {
+
+    color: var(--primary-color);
+
+}
+
+
+/* ==============================
+   ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        transition: none !important;
+
+    }
+
+}

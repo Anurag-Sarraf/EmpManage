@@ -1,0 +1,148 @@
+/* ==============================
+   APPLICATION LAYOUT
+================================= */
+
+.app-layout {
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    padding-top: var(--navbar-height);
+
+    background-color: var(--background-color);
+
+}
+
+
+/* ==============================
+   MAIN CONTENT
+================================= */
+
+.main-content {
+
+    flex: 1;
+
+    width: 100%;
+
+    min-width: 0;
+
+}
+
+.page-container {
+
+    width: 100%;
+    max-width: 1600px;
+
+    margin: 0 auto;
+
+    padding: 28px;
+
+}
+
+
+/* ==============================
+   FOOTER
+================================= */
+
+.emp-footer {
+
+    width: 100%;
+
+    background-color: var(--footer-bg);
+
+    border-top: 1px solid var(--border-color);
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+}
+
+.footer-container {
+
+    max-width: 1600px;
+
+    margin: 0 auto;
+
+    padding: 20px 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+}
+
+.footer-brand,
+.footer-tech {
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+}
+
+.footer-links {
+
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+.footer-links a {
+
+    color: var(--text-secondary);
+
+    text-decoration: none;
+
+}
+
+.footer-links a:hover {
+
+    color: var(--primary-color);
+
+}
+
+
+/* ==============================
+   RESPONSIVE LAYOUT
+================================= */
+
+@media (max-width: 768px) {
+
+    .page-container {
+
+        padding: 20px 16px;
+
+    }
+
+    .footer-container {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 20px 16px;
+
+        gap: 12px;
+
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .page-container {
+
+        padding: 16px 12px;
+
+    }
+
+}

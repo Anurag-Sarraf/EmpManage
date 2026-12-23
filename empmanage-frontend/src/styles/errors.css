@@ -1,0 +1,234 @@
+/* =================================
+   ERROR PAGE LAYOUT
+==================================== */
+
+.error-page {
+    width: 100%;
+    min-height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    color: var(--text-primary);
+}
+
+.error-content {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+
+/* =================================
+   ERROR ICON
+==================================== */
+
+.error-icon {
+    width: 90px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin: 0 auto 22px;
+}
+
+.error-icon-danger {
+    background: rgba(239, 68, 68, 0.10);
+    color: #ef4444;
+}
+
+.error-icon-primary {
+    background: rgba(37, 99, 235, 0.10);
+    color: #3b82f6;
+}
+
+
+/* =================================
+   ERROR CODE
+==================================== */
+
+.error-code {
+    font-size: clamp(76px, 12vw, 110px);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -4px;
+    margin: 0 0 18px;
+}
+
+.error-code-danger {
+    color: #dc2626;
+}
+
+.error-code-primary {
+    color: #2563eb;
+}
+
+
+/* =================================
+   ERROR INFORMATION
+==================================== */
+
+.error-content h2 {
+    font-size: 30px;
+    font-weight: 750;
+    margin: 0 0 15px;
+}
+
+.error-description {
+    max-width: 470px;
+    margin: 0 auto;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   ACTION BUTTONS
+==================================== */
+
+.error-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.error-primary-btn,
+.error-secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 12px 20px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.error-primary-btn {
+    background: #2563eb;
+    color: #ffffff;
+    border: 1px solid #2563eb;
+}
+
+.error-primary-btn:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    color: #ffffff;
+}
+
+.error-secondary-btn {
+    background: var(--card-bg);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+.error-secondary-btn:hover {
+    border-color: #3b82f6;
+    color: #3b82f6;
+}
+
+.error-primary-btn:focus-visible,
+.error-secondary-btn:focus-visible {
+    outline: 2px solid #3b82f6;
+    outline-offset: 4px;
+}
+
+
+/* =================================
+   APPLICATION BRAND
+==================================== */
+
+.error-brand {
+    margin-top: 35px;
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+
+/* =================================
+   DARK THEME
+==================================== */
+
+[data-theme="dark"] .error-code-danger,
+[data-bs-theme="dark"] .error-code-danger {
+    color: #f87171;
+}
+
+[data-theme="dark"] .error-code-primary,
+[data-bs-theme="dark"] .error-code-primary {
+    color: #60a5fa;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+==================================== */
+
+@media (max-width: 768px) {
+
+    .error-page {
+        padding: 35px 18px;
+    }
+
+    .error-content h2 {
+        font-size: 26px;
+    }
+
+    .error-icon {
+        width: 80px;
+        height: 80px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .error-page {
+        min-height: 60vh;
+        padding: 30px 15px;
+    }
+
+    .error-icon {
+        width: 70px;
+        height: 70px;
+        margin-bottom: 18px;
+    }
+
+    .error-icon svg {
+        width: 34px;
+        height: 34px;
+    }
+
+    .error-content h2 {
+        font-size: 24px;
+    }
+
+    .error-description {
+        font-size: 14px;
+    }
+
+    .error-actions {
+        flex-direction: column-reverse;
+    }
+
+    .error-primary-btn,
+    .error-secondary-btn {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .error-brand {
+        margin-top: 25px;
+        font-size: 11px;
+    }
+
+}

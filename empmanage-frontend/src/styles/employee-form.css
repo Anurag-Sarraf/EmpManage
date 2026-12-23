@@ -1,0 +1,536 @@
+/* =================================
+   EMPLOYEE PAGE
+==================================== */
+
+.emp-form-page {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 8px 0 30px;
+    color: var(--text-primary);
+}
+
+.emp-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.emp-back-link:hover {
+    color: #3b82f6;
+}
+
+.emp-page-heading {
+    margin-bottom: 26px;
+}
+
+.emp-page-heading h1 {
+    font-size: 30px;
+    font-weight: 750;
+    letter-spacing: -0.7px;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.emp-page-heading p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+
+/* =================================
+   FORM CARD
+==================================== */
+
+.emp-form-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    box-shadow: var(--card-shadow);
+    overflow: hidden;
+}
+
+.emp-form-section {
+    padding: 28px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+
+/* =================================
+   SECTION HEADING
+==================================== */
+
+.emp-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 26px;
+}
+
+.emp-section-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background-color: rgba(59, 130, 246, 0.12);
+    color: #3b82f6;
+}
+
+.emp-section-heading h2 {
+    font-size: 18px;
+    font-weight: 650;
+    color: var(--text-primary);
+    margin: 0 0 5px;
+}
+
+.emp-section-heading p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+
+/* =================================
+   FORM GRID
+==================================== */
+
+.emp-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 23px;
+}
+
+.emp-full-width {
+    grid-column: 1 / -1;
+}
+
+.emp-form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.emp-form-field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.emp-required {
+    color: #ef4444;
+}
+
+
+/* =================================
+   INPUTS AND SELECT
+==================================== */
+
+.emp-form-field input,
+.emp-form-field select {
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.emp-form-field input::placeholder {
+    color: var(--text-secondary);
+    opacity: 0.8;
+}
+
+.emp-form-field input:focus,
+.emp-form-field select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.emp-form-field input:disabled,
+.emp-form-field select:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.emp-form-field input[type="date"] {
+    color-scheme: light;
+}
+
+[data-theme="dark"] .emp-form-field input[type="date"],
+[data-bs-theme="dark"] .emp-form-field input[type="date"] {
+    color-scheme: dark;
+}
+
+
+/* =================================
+   VALIDATION ERRORS
+==================================== */
+
+.emp-form-field .emp-input-error {
+    border-color: #ef4444;
+}
+
+.emp-form-field .emp-input-error:focus {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.12);
+}
+
+.emp-field-error {
+    color: #ef4444;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.emp-form-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 16px;
+    margin: 24px 28px 0;
+    border: 1px solid rgba(239, 68, 68, 0.25);
+    border-radius: 8px;
+    background-color: rgba(239, 68, 68, 0.08);
+    color: #ef4444;
+    font-size: 13px;
+}
+
+.emp-form-alert svg {
+    flex-shrink: 0;
+}
+
+
+/* =================================
+   FORM ACTIONS
+==================================== */
+
+.emp-form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 22px 28px;
+}
+
+.emp-form-note {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.emp-action-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* =================================
+   LOADING AND ERROR STATES
+==================================== */
+
+.emp-page-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    min-height: 320px;
+    padding: 30px;
+    text-align: center;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    color: var(--text-secondary);
+}
+
+.emp-page-state h3 {
+    color: var(--text-primary);
+    font-size: 20px;
+    font-weight: 650;
+    margin: 0;
+}
+
+.emp-page-state p {
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* =================================
+   EDIT EMPLOYEE BANNER
+==================================== */
+
+.emp-edit-banner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+    margin-bottom: 22px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.emp-edit-banner h3 {
+    font-size: 17px;
+    font-weight: 650;
+    margin: 0 0 5px;
+    color: var(--text-primary);
+}
+
+.emp-edit-banner p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+
+/* =================================
+   EMPLOYEE DETAILS HEADER
+==================================== */
+
+.emp-details-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 26px;
+}
+
+.emp-details-header .emp-page-heading {
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   EMPLOYEE PROFILE CARD
+==================================== */
+
+.emp-profile-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 28px;
+    margin-bottom: 24px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    box-shadow: var(--card-shadow);
+}
+
+.emp-profile-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: rgba(59, 130, 246, 0.13);
+    color: #3b82f6;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.emp-profile-avatar.large {
+    width: 90px;
+    height: 90px;
+    font-size: 30px;
+}
+
+.emp-profile-info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.emp-profile-info h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: var(--text-primary);
+}
+
+.emp-profile-info p {
+    color: var(--text-secondary);
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.emp-profile-info > span {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+
+/* =================================
+   EMPLOYEE INFORMATION CARDS
+==================================== */
+
+.emp-details-card {
+    padding: 28px;
+    margin-bottom: 24px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    box-shadow: var(--card-shadow);
+}
+
+.emp-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border-color);
+}
+
+.emp-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.emp-detail-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border-radius: 9px;
+    background-color: rgba(100, 116, 139, 0.09);
+    color: var(--text-secondary);
+}
+
+.emp-detail-value {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.emp-detail-value span {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.emp-detail-value strong {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+
+/* =================================
+   PRIVACY NOTE
+==================================== */
+
+.emp-privacy-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px;
+    background-color: rgba(59, 130, 246, 0.06);
+    border: 1px solid rgba(59, 130, 246, 0.15);
+    border-radius: 10px;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.emp-privacy-note svg {
+    color: #3b82f6;
+    flex-shrink: 0;
+}
+
+
+/* =================================
+   MOBILE RESPONSIVENESS
+==================================== */
+
+@media (max-width: 576px) {
+
+    .emp-form-page {
+        padding-top: 0;
+    }
+
+    .emp-page-heading h1 {
+        font-size: 25px;
+    }
+
+    .emp-form-section,
+    .emp-details-card {
+        padding: 18px;
+    }
+
+    .emp-form-grid,
+    .emp-details-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .emp-form-actions {
+        padding: 18px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .emp-action-group {
+        width: 100%;
+    }
+
+    .emp-action-group > * {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .emp-form-alert {
+        margin: 18px 18px 0;
+    }
+
+    .emp-profile-card {
+        flex-wrap: wrap;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .emp-profile-avatar.large {
+        width: 65px;
+        height: 65px;
+        font-size: 22px;
+    }
+
+    .emp-profile-info h2 {
+        font-size: 21px;
+    }
+
+    .emp-details-header > a {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .emp-section-heading h2 {
+        font-size: 16px;
+    }
+
+    .emp-edit-banner {
+        padding: 18px;
+    }
+
+}
