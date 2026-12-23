@@ -1,0 +1,59 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: empmanage-backend
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: empmanage-backend
+
+  template:
+    metadata:
+      labels:
+        app: empmanage-backend
+
+    spec:
+      containers:
+        - name: empmanage-backend
+          image: empmanage-backend:1.0
+          imagePullPolicy: Never
+
+          ports:
+            - containerPort: 8080
+
+          envFrom:
+            - configMapRef:
+                name: empmanage-backend-config
+
+            - secretRef:
+                name: empmanage-backend-secret
+
+          env:
+            - name: SPRING_DATASOURCE_URL
+              valueFrom:
+                configMapKeyRef:
+                  name: empmanage-backend-config
+                  key: DB_URL
+
+            - name: SPRING_DATASOURCE_USERNAME
+              valueFrom:
+                secretKeyRef:
+                  name: empmanage-backend-secret
+                  key: DB_USERNAME
+
+            - name: SPRING_DATASOURCE_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: empmanage-backend-secret
+                  key: DB_PASSWORD
+
+          resources:
+            requests:
+              memory: "256Mi"
+              cpu: "100m"
+
+            limits:
+              memory: "768Mi"
+              cpu: "500m"

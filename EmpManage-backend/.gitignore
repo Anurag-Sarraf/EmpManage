@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+
+# Kubernetes sensitive credentials
+/kubernetes/backend-secret.yaml
+
+# Local troubleshooting logs
+/backend-error.log

@@ -1,0 +1,11 @@
+# Exclude everything by default
+**
+
+# Include Docker configuration
+!Dockerfile
+!.dockerignore
+
+# Include only the required backend JAR
+!target/
+target/*
+!target/Employee_management_app_backend-0.0.1-SNAPSHOT.jar
